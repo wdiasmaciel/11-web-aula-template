@@ -1,4 +1,4 @@
-export const usuario = {
+const usuario = {
     "email": "admin@email.com",
     "senha": "admin"
 };
